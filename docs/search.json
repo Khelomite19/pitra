@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "publication.html",
+    "href": "publication.html",
+    "title": "Tshiowa Imageologia 7/24",
+    "section": "",
+    "text": "Ordenar por\n      Pré-selecionado\n      \n        Issued - Mais velho\n      \n      \n        Issued - O mais novo\n      \n      \n        Título\n      \n      \n        Journal\n      \n      \n        Rank\n      \n      \n        First\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\nIssued\nTítulo\nJournal\nFirst\nRank\n\n\n\n\n\nNenhum item correspondente\n De volta ao topo"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2\n\n\n\n\n\n De volta ao topo"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Posts",
+    "section": "",
+    "text": "Obrigada por tirar um tempo para visitar meu blog! Espero que você aproveite a leitura e encontre conteúdos inspiradores e interessantes aqui. Para mais informações sobre mim, siga este link: sobre mim.\n\n\n\n\nOlá! Eu sou o Dra. Filomena D.F.J Pitra."
+  },
+  {
+    "objectID": "blog.html#artigos-de-blog",
+    "href": "blog.html#artigos-de-blog",
+    "title": "Posts",
+    "section": "📮 Artigos de Blog",
+    "text": "📮 Artigos de Blog\n\n\n\n\n\n\n\nPost With Code\n\n\n\n011/nov/+0100\n\n\n\n\n\n\nnews\n\n\n \n\n\n\n\n\nposts\n\n\n \n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n2929/out/+0100\n\n\n\n\n\n\nnews\n\n\n \n\n\n\n\n\nposts\n\n\n \n\n\n\n\n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Sobre Mim",
+    "section": "",
+    "text": "Sou médica geral e atualmente residente em Imagiologia, com experiência no atendimento a pacientes em contextos de urgência, ambulatório e internamento.\nTrabalho diariamente com técnicas de diagnóstico e tratamento por imagem, combinando conhecimento clínico e análise avançada de imagens médicas."
+  },
+  {
+    "objectID": "about.html#formação-académica-e-profissional",
+    "href": "about.html#formação-académica-e-profissional",
+    "title": "Sobre Mim",
+    "section": "👩‍🎓 Formação Académica e Profissional",
+    "text": "👩‍🎓 Formação Académica e Profissional\n\nEspecialização em Imagiologia — Hospital Geral de Cabinda (2022)\nExperiência Médica — Clínica Maimona & Filhos (2019–2022)\nMD — Medicina Geral — Universidade de Liev 1, Ucrânia (2010)\nDiploma em Biologia Matemática — Cabinda, Angola (2009)"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Filomena De Fátima J. Pitra MD.",
@@ -7,115 +49,10 @@
     "text": "👩‍⚕️   Sou Médica Interna em Imagiologia, com conhecimentos e competências para abordar pacientes com diversas patologias e realizar técnicas de diagnóstico de Imagiologia médica.\n👜 Sou funcionária angolana, trabalhando no Hospital Geral de Cabinda 💝 da Província de Cabinda em Angola.\nMeu trabalho inclui o diagnóstico de doenças por meio de imagens, combinando minhas habilidades clínicas de médica geral. Analiso dados de imagens dos pacientes utilizando diversas ferramentas de software.\nNeste site, você encontrará minha lista de publicações, apresentações, meu CV e um blog técnico.\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Posts",
-    "section": "",
-    "text": "Olá! Eu sou o Dra. Filomena D.F.J Pitra. Obrigada por tirar um tempo para visitar meu blog! Espero que você aproveite a leitura e encontre conteúdos inspiradores e interessantes aqui. Para mais informações sobre mim, siga este link: Sobre mim\n\n\n\n📮 Artigos de Blog\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\n\n\n011/Nov/+0100\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\n\n\n2929/Oct/+0100\n\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "posts/welcome/index.html",
     "href": "posts/welcome/index.html",
     "title": "Welcome To My Blog",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Sobre mim",
-    "section": "",
-    "text": "👋👋👋 Olá, sou Filomena Pitra,\nSou médica geral, 😍Residente em Imagiologia😍, com conhecimentos e competências para abordar pacientes com diversas patologias e realizar técnicas de diagnóstico e tratamento, tanto de menor quanto de maior complexidade, seja em caráter eletivo ou de urgência🏣, em regime de ambulatório🚑 ou hospitalar 🏥."
-  },
-  {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
-    "section": "",
-    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "blog.html#artigos-de-blog",
-    "href": "blog.html#artigos-de-blog",
-    "title": "Posts",
-    "section": "📮 Artigos de Blog",
-    "text": "📮 Artigos de Blog\n\n\n\n\n\n\n\nPost With Code\n\n\n\n011/nov/+0100\n\n\n\n\n\nnews\n\n\n \n\n\n\n\nposts\n\n\n \n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n2929/out/+0100\n\n\n\n\n\nnews\n\n\n \n\n\n\n\nposts\n\n\n \n\n\n\n\n\n\n\n\n\nNenhum item correspondente"
-  },
-  {
-    "objectID": "about.html#education",
-    "href": "about.html#education",
-    "title": "Sobre mim",
-    "section": "Education",
-    "text": "Education\n\nPh.D. in Biostatistics, 2017\nUniversity of Lille, France\nM.Sc. in Biostatistics, Bioinformatics and Genomics (Specialised in Biostatistics), 2011\nUniversity Claude Bernard Lyon 1, France\nB.Sc. in Biology (Specialised in Biostatistics), 2009\nUniversity Claude Bernard Lyon 1, France"
-  },
-  {
-    "objectID": "about.html#interests",
-    "href": "about.html#interests",
-    "title": "Sobre mim",
-    "section": "Interests",
-    "text": "Interests\n\nWatching Movies\nQuarto\nMulti-omics\nLongitudinal Data\nData Analysis\nData Visualisation\nKnowledge Sharing\nLearning New Skills"
-  },
-  {
-    "objectID": "publication.html",
-    "href": "publication.html",
-    "title": "Tshiowa Imageologia 7/24",
-    "section": "",
-    "text": "Ordenar por\n       Pré-selecionado\n         \n          Issued - Mais velho\n        \n         \n          Issued - O mais novo\n        \n         \n          Título\n        \n         \n          Journal\n        \n         \n          Rank\n        \n         \n          First\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\nIssued\n\n\nTítulo\n\n\nJournal\n\n\nFirst\n\n\nRank\n\n\n\n\n\n\n\nNenhum item correspondente\n\n De volta ao topo"
-  },
-  {
-    "objectID": "about.html#interesses",
-    "href": "about.html#interesses",
-    "title": "Sobre mim",
-    "section": "Interesses",
-    "text": "Interesses\n\nCozinhar 🍕🍇🥥\nViajar ✈️🚢🚅\nMedicina Geral 🤒🩺😷🤕\nImagiologia Médica 👀🖥️🔆\nAprendizado de Novas Línguas e Culturas 📑\nCompartilhamento de Conhecimento 📑"
-  },
-  {
-    "objectID": "about.html#bio",
-    "href": "about.html#bio",
-    "title": "Sobre mim",
-    "section": "🎗️ BIO",
-    "text": "🎗️ BIO\nSou médica geral em especialização no departamento de imagiologia do Hospital Geral de Cabinda."
-  },
-  {
-    "objectID": "about.html#background",
-    "href": "about.html#background",
-    "title": "Sobre mim",
-    "section": "💼 Background",
-    "text": "💼 Background\n\n\nEspecialização em Imagiologia, 2022\nHospital Geral de Cabinda, Angola\nExperiência Médica na Clínica Maimona & Filhos, 2019 - 2022\nClínica Maimona & Filhos de Cabinda, Angola\nMD. Licenciatura, Medicina Geral, 2010\nUniversidade de Liev 1, Ucrânia\nDiploma em Biologia Matemática, 2009\nEnsino médio em Cabinda, Angola\n\n\n\nInteresses\n\nCozinhar 🍕🍇🥥\nViajar ✈️🚢🚅\nMedicina Geral 🤒🩺😷🤕\nImagiologia Médica 👀🖥️🔆\nAprendizado de Novas Línguas e Culturas 📑\nCompartilhamento de Conhecimento 📑"
-  },
-  {
-    "objectID": "about.html#background-1",
-    "href": "about.html#background-1",
-    "title": "Sobre mim",
-    "section": "💼 Background",
-    "text": "💼 Background\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAtualmente, estou no Departamento de Imagiologia no Hospital Geral de Cabinda, Angola, onde realizo a maior parte da minha formação, participando em reuniões científicas, cursos, comunicações e publicações, além de outras atividades de valorização profissional."
-  },
-  {
-    "objectID": "about.html#objectivos",
-    "href": "about.html#objectivos",
-    "title": "Sobre mim",
-    "section": "📌Objectivos :",
-    "text": "📌Objectivos :\n\n\n\n\n\n\n\nOs meus objectivos são:\n\nperfeiçoar Habilidades Diagnósticas: Desenvolver competências avançadas na interpretação de imagens médicas, como radiografias, tomografias, ressonâncias magnéticas e ultrassonografias.\nDominar Tecnologias de Imagem: Aprender a utilizar equipamentos de última geração para obter imagens médicas de alta qualidade.\nConduzir Pesquisas Clínicas: Realizar pesquisas para melhorar as técnicas de imagem e contribuir para o avanço da medicina diagnóstica.\nColaborar em Equipes Multidisciplinares: Trabalhar com outros profissionais de saúde para fornecer diagnósticos precisos e planejar tratamentos eficazes.\nAprimorar Técnicas Intervencionistas: Desenvolver habilidades em procedimentos intervencionistas guiados por imagem, como biópsias e drenagens.\nEducação e Ensino: Participar na formação de novos médicos e técnicos, transmitindo conhecimentos e experiências adquiridos.\nPublicações e Comunicações Científicas: Publicar estudos e participar de congressos para compartilhar descobertas e inovações.\nContribuir para a Saúde Pública"
-  },
-  {
-    "objectID": "about.html#contexto",
-    "href": "about.html#contexto",
-    "title": "Sobre mim",
-    "section": "👩‍🎓Contexto",
-    "text": "👩‍🎓Contexto\n\n\nEspecialização em Imagiologia, 2022\nHospital Geral de Cabinda, Angola\nExperiência Médica na Clínica Maimona & Filhos, 2019 - 2022\nClínica Maimona & Filhos de Cabinda, Angola\nMD. Licenciatura, Medicina Geral, 2010\nUniversidade de Liev 1, Ucrânia\nDiploma em Biologia Matemática, 2009\nEnsino médio em Cabinda, Angola"
-  },
-  {
-    "objectID": "about.html#gostos",
-    "href": "about.html#gostos",
-    "title": "Sobre mim",
-    "section": "💃Gostos",
-    "text": "💃Gostos\n\n\nCozinhar 🍕🍇🥥\nViajar ✈️🚢🚅\nMedicina Geral 🤒🩺😷🤕\nImagiologia Médica 👀🖥️🔆\nAprendizado de Novas Línguas e Culturas 📑\nCompartilhamento de Conhecimento 📑"
-  },
-  {
-    "objectID": "about.html#gostos-sec-gostos",
-    "href": "about.html#gostos-sec-gostos",
-    "title": "Sobre mim",
-    "section": "💃Gostos {#sec-💃gostos}",
-    "text": "💃Gostos {#sec-💃gostos}\n\n\nCozinhar 🍕🍇🥥\nViajar ✈️🚢🚅\nMedicina Geral 🤒🩺😷🤕\nImagiologia Médica 👀🖥️🔆\nAprendizado de Novas Línguas e Culturas 📑\nCompartilhamento de Conhecimento 📑"
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts.\n\n\n\n De volta ao topo"
   }
 ]
